@@ -1,2 +1,3 @@
-# ICC-Management-System
-ICC Management System in C++ A simple and interactive console program that applies real OOP concepts like classes, objects, association, aggregation, and composition. It lets you manage players, teams, and cricket boards by adding data, updating stats, and linking teams all through an easy menu-based system.
+ICC Management System – C++ OOP Project
+
+This is a simple, interactive console program in C++ that lets you manage players, teams, and cricket boards. It’s built with Object-Oriented Programming concepts like classes, objects, aggregation, and composition, so you can see how real-world relationships work in code. Use the menu to add players, update stats, create teams, and link them to boards—perfect for learning OOP while having fun with cricket!

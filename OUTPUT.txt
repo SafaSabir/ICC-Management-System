@@ -1,0 +1,33 @@
+ICC Management System Menu:
+1. Add Player
+2. Display All Players
+3. Update Player Stats
+4. Add Team
+5. Add Player to Team
+6. Display All Teams
+7. Add Cricket Board
+8. Add Team to Board
+9. Display All Boards
+10. Exit
+Enter choice: 1
+Enter Player ID: 12
+Enter Name: SAFA
+Enter Age: 19
+Enter Role (e.g., Batsman, Bowler): Batsman
+Enter Matches Played: 5
+Enter Runs: 3000
+Enter Wickets: 2
+
+ICC Management System Menu:
+1. Add Player
+2. Display All Players
+3. Update Player Stats
+4. Add Team
+5. Add Player to Team
+6. Display All Teams
+7. Add Cricket Board
+8. Add Team to Board
+9. Display All Boards
+10. Exit
+Enter choice: 10
+Exiting...

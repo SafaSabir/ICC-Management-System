@@ -1,33 +1,33 @@
-ICC Management System Menu:
-1. Add Player
-2. Display All Players
-3. Update Player Stats
-4. Add Team
-5. Add Player to Team
-6. Display All Teams
-7. Add Cricket Board
-8. Add Team to Board
-9. Display All Boards
-10. Exit
+--- ICC Management System Menu ---
+1. Add New Player
+2. Create New Team
+3. Play T20 Match
+4. Play ODI Match
+5. Exit
 Enter choice: 1
-Enter Player ID: 12
-Enter Name: SAFA
-Enter Age: 19
-Enter Role (e.g., Batsman, Bowler): Batsman
-Enter Matches Played: 5
-Enter Runs: 3000
-Enter Wickets: 2
+Enter ID: 12
+Enter Name: BABAR AZAM
+Enter Age: 29
+Enter Role: Top-order Batter
+Matches, Runs, Wickets (Space separated): 117 3955 0
+Saved successfully to players.csv!
 
-ICC Management System Menu:
-1. Add Player
-2. Display All Players
-3. Update Player Stats
-4. Add Team
-5. Add Player to Team
-6. Display All Teams
-7. Add Cricket Board
-8. Add Team to Board
-9. Display All Boards
-10. Exit
-Enter choice: 10
-Exiting...
+--- ICC Management System Menu ---
+1. Add New Player
+2. Create New Team
+3. Play T20 Match
+4. Play ODI Match
+5. Exit
+Enter choice: 3
+Enter Match ID: 101
+Team 1: Pakistan
+Team 2: India
+Match ID: 101 | Pakistan vs India | Result: Pakistan won (T20 Format)
+
+--- ICC Management System Menu ---
+1. Add New Player
+2. Create New Team
+3. Play T20 Match
+4. Play ODI Match
+5. Exit
+Enter choice: 5

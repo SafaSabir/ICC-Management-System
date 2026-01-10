@@ -2,7 +2,10 @@
 #include <fstream>
 #include <string>
 #include <vector>
+#include <limits>
+
 using namespace std;
+
 template <class T>
 class List {
 public:
@@ -131,43 +134,58 @@ int main() {
         
         if (!(cin >> choice)) {
             cin.clear();
-            cin.ignore(1000, '\n');
+            cin.ignore(numeric_limits<streamsize>::max(), '\n');
             continue;
         }
 
         if (choice == 1) {
             int id, age, m, r, w;
             string name, role;
+            
             cout << "Enter ID: "; cin >> id;
-            cout << "Enter Name: "; cin >> name;
+            
+            // Buffer saaf karna zaroori hai getline se pehle
+            cin.ignore(numeric_limits<streamsize>::max(), '\n'); 
+            
+            cout << "Enter Name: "; 
+            getline(cin, name); // Ab space wala naam masla nahi karega
+            
             cout << "Enter Age: "; cin >> age;
-            cout << "Enter Role: "; cin >> role;
-            cout << "Matches, Runs, Wickets: "; cin >> m >> r >> w;
+            
+            cin.ignore(numeric_limits<streamsize>::max(), '\n');
+            cout << "Enter Role: "; 
+            getline(cin, role);
+            
+            cout << "Matches, Runs, Wickets (Space separated): "; 
+            cin >> m >> r >> w;
             
             Player p(id, name, age, role, m, r, w);
             p.saveToCSV();
-            cout << "Saved!" << endl;
+            cout << "Saved successfully to players.csv!" << endl;
         } 
         else if (choice == 2) {
             Team t;
             cout << "Enter Team ID: "; cin >> t.teamID;
-            cout << "Enter Name: "; cin >> t.teamName;
-            cout << "Enter Country: "; cin >> t.country;
+            cin.ignore();
+            cout << "Enter Team Name: "; getline(cin, t.teamName);
+            cout << "Enter Country: "; getline(cin, t.country);
             cout << "Done!" << endl;
         }
         else if (choice == 3) {
             T20Match m;
             cout << "Enter Match ID: "; cin >> m.matchID;
-            cout << "Team 1: "; cin >> m.team1;
-            cout << "Team 2: "; cin >> m.team2;
+            cin.ignore();
+            cout << "Team 1: "; getline(cin, m.team1);
+            cout << "Team 2: "; getline(cin, m.team2);
             m.playMatch();
             m.displayMatch();
         }
         else if (choice == 4) {
             ODIMatch m;
             cout << "Enter Match ID: "; cin >> m.matchID;
-            cout << "Team 1: "; cin >> m.team1;
-            cout << "Team 2: "; cin >> m.team2;
+            cin.ignore();
+            cout << "Team 1: "; getline(cin, m.team1);
+            cout << "Team 2: "; getline(cin, m.team2);
             m.playMatch();
             m.displayMatch();
         }
